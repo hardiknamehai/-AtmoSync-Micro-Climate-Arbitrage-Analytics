@@ -1,0 +1,2 @@
+Logging project progress: Built Kafka ingestion, Snowflake setup, dbt transformation, and Superset dashboard.
+Update log for day -0. Working on AtmoSync pipeline.
