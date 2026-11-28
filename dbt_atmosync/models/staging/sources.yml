@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    database: ATMOSYNC_DB
+    schema: RAW
+    tables:
+      - name: container_telemetry_raw
+      - name: commodity_pricing_raw

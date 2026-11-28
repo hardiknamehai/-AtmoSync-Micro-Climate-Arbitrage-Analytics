@@ -1,0 +1,7 @@
+.venv/
+.venv312/
+dbt_atmosync/target/
+dbt_atmosync/logs/
+__pycache__/
+*.pyc
+.DS_Store

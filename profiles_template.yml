@@ -1,0 +1,16 @@
+# Copy this to ~/.dbt/profiles.yml (create the folder if it doesn't exist)
+# and fill in your Snowflake credentials.
+
+atmosync:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: "<your_account_identifier>"   # e.g. xy12345.ap-south-1
+      user: "<your_username>"
+      password: "<your_password>"
+      role: "ACCOUNTADMIN"
+      database: ATMOSYNC_DB
+      warehouse: ATMOSYNC_WH
+      schema: STAGING
+      threads: 4
